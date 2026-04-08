@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "level": "Easy",
+    "type": "synonym",
+    "question": "What is a synonym for 'fast'?",
+    "options": ["Slow", "Quick", "Heavy", "Bright"],
+    "answer": "Quick",
+    "explanation": "'Quick' means moving fast or doing something in a short time."
+  },
+  {
+    "id": 2,
+    "level": "Easy",
+    "type": "meaning",
+    "question": "What does 'Enormous' mean?",
+    "options": ["Very small", "Average size", "Very large", "Invisible"],
+    "answer": "Very large",
+    "explanation": "'Enormous' means extraordinarily large in size or extent."
+  },
+  {
+    "id": 3,
+    "level": "Medium",
+    "type": "fill_in_the_blank",
+    "question": "She expressed her ________ for the beautiful gift.",
+    "options": ["Anger", "Apathy", "Gratitude", "Sorrow"],
+    "answer": "Gratitude",
+    "explanation": "Gratitude is the quality or feeling of being thankful."
+  },
+  {
+    "id": 4,
+    "level": "Medium",
+    "type": "synonym",
+    "question": "Which of these is a synonym for 'diligent'?",
+    "options": ["Lazy", "Careless", "Hardworking", "Sleepy"],
+    "answer": "Hardworking",
+    "explanation": "A diligent person is hardworking and shows care in their duties."
+  },
+  {
+    "id": 5,
+    "level": "Hard",
+    "type": "meaning",
+    "question": "What is the meaning of 'Ephemeral'?",
+    "options": ["Lasting forever", "Short-lived", "Extremely heavy", "Made of silver"],
+    "answer": "Short-lived",
+    "explanation": "Ephemeral refers to something that lasts for a very short time."
+  },
+  {
+    "id": 6,
+    "level": "Hard",
+    "type": "fill_in_the_blank",
+    "question": "The scientist's theory was so ________ that few could comprehend it.",
+    "options": ["Simple", "Esoteric", "Common", "Loud"],
+    "answer": "Esoteric",
+    "explanation": "Esoteric describes things intended for or likely to be understood by only a small number of people with a specialized knowledge or interest."
+  },
+  {
+    "id": 7,
+    "level": "Hard",
+    "type": "synonym",
+    "question": "What is a synonym for 'Ubiquitous'?",
+    "options": ["Rare", "Omnipresent", "Obsolete", "Fragile"],
+    "answer": "Omnipresent",
+    "explanation": "Ubiquitous means found everywhere, similar to omnipresent."
+  },
+  {
+    "id": 8,
+    "level": "Medium",
+    "type": "meaning",
+    "question": "What does it mean to be 'Ambivalent'?",
+    "options": ["Having mixed feelings", "Extremely certain", "Very angry", "Completely ignorant"],
+    "answer": "Having mixed feelings",
+    "explanation": "Being ambivalent means having mixed feelings or contradictory ideas about something or someone."
+  }
+]
